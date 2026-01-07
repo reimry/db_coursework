@@ -1,0 +1,70 @@
+
+
+body.app-body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+}
+
+body.app-body > header {
+    flex-shrink: 0;
+}
+
+body.app-body > nav[class*="border"] {
+    flex-shrink: 0;
+}
+
+body.app-body > main {
+    flex: 1;
+    min-height: 0;
+}
+
+.count-col {
+    width: 40px;
+    color: #ccc;
+    font-size: 0.8rem;
+    text-align: right;
+    border: none !important;
+    background-color: transparent !important;
+    padding-right: 10px;
+    vertical-align: middle;
+    user-select: none;
+}
+
+.id-col {
+    width: 60px;
+    text-align: center;
+    color: #666;
+}
+
+body.app-body[data-layout="top"] {
+    flex-direction: column;
+}
+
+body.app-body[data-layout="top"] > nav {
+    flex-shrink: 0;
+    padding: 0.5rem 1rem !important;
+}
+
+body.app-body[data-layout="top"] > main {
+    flex: 1;
+    overflow-y: auto;
+}
+
+body.app-body[data-layout="top"] nav .nav-pills {
+    gap: 0.25rem;
+}
+
+body.app-body[data-layout="top"] nav .nav-link {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.9rem;
+}
+
+body.app-body[data-layout="left"] > .d-flex,
+body.app-body[data-layout="right"] > .d-flex {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
